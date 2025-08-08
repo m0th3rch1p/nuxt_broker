@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@config "../../../tailwind.config.js";
+/* @tailwind utilities; */
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+@font-face {
+  font-family: nytcheltenhamdisplayheavy;
+  src: url("https://g1.nyt.com/fonts/family/cheltenham/cheltenham-normal-700.530cfb72378419eedb60da7e266ad5f1.woff2") format("woff");
+  font-weight: 400;
+  font-style: normal
+}
+
+@font-face {
+  font-family: nytcheltenhamdisplay2bold;
+  src: url("https://g1.nyt.com/fonts/family/cheltenham/cheltenham-normal-700.530cfb72378419eedb60da7e266ad5f1.woff2") format("woff");
+  font-weight: 400;
+  font-style: normal
+}
+
+@font-face {
+  font-family: nytcheltenhamdisplay5bold;
+  src: url("https://g1.nyt.com/fonts/family/cheltenham/cheltenham-normal-700.530cfb72378419eedb60da7e266ad5f1.woff2") format("woff");
+  font-weight: 400;
+  font-style: normal
+}
+
+@font-face {
+  font-family: nytcheltenhamdisplay2bold;
+  font-weight: 400;
+  font-style: normal;
+  src: url("https://g1.nyt.com/fonts/family/cheltenham/cheltenham-normal-700.530cfb72378419eedb60da7e266ad5f1.woff2") format("woff")
+}
+
+@font-face {
+  font-family: nytcheltenhamcondensedBdthree;
+  src: url("https://g1.nyt.com/fonts/family/cheltenham/cheltenham-normal-700.530cfb72378419eedb60da7e266ad5f1.woff2") format("woff");
+  font-weight: 400;
+  font-style: normal
+}
+
+
+
+@layer base {
+  html {
+    font-family: nytcheltenhamdisplayheavy, nyt-cheltenham-cond, nyt-cheltenham, cheltenham-fallback-georgia, cheltenham-fallback-noto, serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-nyt-black;
+    line-height: 1.6;
+  }
+}
+
+@utility story-content {
+  @apply prose prose-lg max-w-none;
+  @apply prose-headings:font-nyt prose-headings:text-nyt-black;
+  @apply prose-p:leading-relaxed prose-p:text-nyt-black;
+  @apply prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline;
+}
+
+@utility content-box {
+  @apply mx-auto px-6 py-8;
+  max-width: 600px;
+}
+
+@utility hero-section {
+  @apply relative flex min-h-screen items-center justify-center;
+}
+
+@utility sticky-graphic {
+  @apply sticky top-0 flex h-screen items-center justify-center;
+}
